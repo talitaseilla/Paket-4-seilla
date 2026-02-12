@@ -1,0 +1,1400 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="STStyle - Toko online sepatu premium dengan kualitas terbaik, desain modern, dan harga terjangkau. Temukan sepatu impian Anda hari ini!">
+<meta name="keywords" content="sepatu online, toko sepatu, sepatu premium, sepatu branded, beli sepatu online">
+<meta name="author" content="STStyle">
+<meta property="og:title" content="STStyle - Sepatu Premium untuk Setiap Langkah">
+<meta property="og:description" content="Temukan koleksi sepatu premium dengan kualitas terbaik dan harga terjangkau. Pengiriman cepat ke seluruh Indonesia.">
+<meta property="og:image" content="https://ststyle.example/og-image.jpg">
+<meta property="og:url" content="https://ststyle.example">
+<title>STStyle - Sepatu Premium untuk Setiap Langkah</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="backgraund.jpg" rel="stylesheet">
+<style>
+:root {
+--primary-color: #0a192f;
+--secondary-color: #112240;
+--accent-color: #64ffda;
+--dark-color: #020c1b;
+--light-color: #0a192f;
+--success-color: #112240;
+--gray-color: #8892b0;
+--light-gray: #1a2a40;
+--shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+--shadow-hover: 0 6px 25px rgba(0, 0, 0, 0.3);
+--border-radius: 12px;
+--transition: all 0.4s ease;
+}
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: 'Poppins', sans-serif;
+color: #e6f1ff;
+background-color: #020c1b;
+line-height: 1.6;
+overflow-x: hidden;
+}
+h1, h2, h3, h4, h5 {
+font-family: 'Playfair Display', serif;
+font-weight: 700;
+line-height: 1.3;
+color: #e6f1ff;
+}
+.container {
+width: 90%;
+max-width: 1200px;
+margin: 0 auto;
+padding: 0 15px;
+}
+/* Header Styles */
+header {
+background-color: rgba(10, 25, 47, 0.95);
+box-shadow: var(--shadow);
+position: fixed;
+width: 100%;
+top: 0;
+z-index: 1000;
+padding: 15px 0;
+backdrop-filter: blur(10px);
+}
+.header-container {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.logo {
+display: flex;
+align-items: center;
+font-family: 'Playfair Display', serif;
+font-size: 28px;
+font-weight: 800;
+color: var(--accent-color);
+text-decoration: none;
+}
+.logo i {
+margin-right: 8px;
+font-size: 32px;
+}
+.logo span {
+color: #e6f1ff;
+}
+nav ul {
+display: flex;
+list-style: none;
+}
+nav ul li {
+margin-left: 30px;
+}
+nav ul li a {
+text-decoration: none;
+color: #e6f1ff;
+font-weight: 500;
+font-size: 16px;
+transition: var(--transition);
+position: relative;
+padding: 5px 0;
+}
+nav ul li a:hover,
+nav ul li a.active {
+color: var(--accent-color);
+}
+nav ul li a::after {
+content: '';
+position: absolute;
+bottom: 0;
+left: 0;
+width: 0;
+height: 2px;
+background-color: var(--accent-color);
+transition: var(--transition);
+}
+nav ul li a:hover::after,
+nav ul li a.active::after {
+width: 100%;
+}
+.header-icons {
+display: flex;
+align-items: center;
+}
+.header-icons a {
+margin-left: 20px;
+color: #e6f1ff;
+font-size: 20px;
+transition: var(--transition);
+}
+.header-icons a:hover {
+color: var(--accent-color);
+transform: translateY(-2px);
+}
+.whatsapp-btn {
+background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+color: white;
+border: none;
+border-radius: 50px;
+padding: 12px 25px;
+font-weight: 600;
+font-size: 16px;
+margin-left: 15px;
+box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+transition: var(--transition);
+display: flex;
+align-items: center;
+text-decoration: none;
+}
+.whatsapp-btn i {
+margin-right: 8px;
+font-size: 20px;
+}
+.whatsapp-btn:hover {
+transform: translateY(-2px);
+box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+box-shadow: 0 0 15px rgba(100, 255, 218, 0.5);
+}
+.mobile-menu-btn {
+display: none;
+background: none;
+border: none;
+font-size: 24px;
+color: #e6f1ff;
+cursor: pointer;
+}
+/* Hero Section */
+.hero {
+background: linear-gradient(135deg, rgba(10, 25, 47, 0.95) 0%, rgba(17, 34, 64, 0.98) 100%), url('https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80');
+background-size: cover;
+background-position: center;
+height: 100vh;
+display: flex;
+align-items: center;
+text-align: center;
+color: white;
+padding-top: 70px;
+}
+.hero-content {
+max-width: 800px;
+margin: 0 auto;
+padding-top: 50px;
+}
+.hero h1 {
+font-size: 56px;
+margin-bottom: 20px;
+text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+animation: fadeInDown 1s ease;
+color: #e6f1ff;
+}
+.hero p {
+font-size: 22px;
+margin-bottom: 40px;
+opacity: 0.9;
+color: #a8b2d1;
+animation: fadeInUp 1s ease 0.2s forwards;
+opacity: 0;
+}
+.hero-buttons {
+display: flex;
+justify-content: center;
+gap: 15px;
+animation: fadeInUp 1s ease 0.4s forwards;
+opacity: 0;
+}
+.btn {
+display: inline-block;
+background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+color: var(--accent-color);
+padding: 16px 40px;
+border-radius: 50px;
+text-decoration: none;
+font-weight: 600;
+font-size: 18px;
+transition: var(--transition);
+border: 2px solid var(--accent-color);
+cursor: pointer;
+box-shadow: 0 4px 15px rgba(100, 255, 218, 0.3);
+}
+.btn:hover {
+background-color: rgba(100, 255, 218, 0.1);
+color: white;
+transform: translateY(-3px);
+box-shadow: 0 6px 20px rgba(100, 255, 218, 0.5);
+}
+.btn-secondary {
+background-color: transparent;
+color: white;
+border-color: white;
+}
+.btn-secondary:hover {
+background-color: rgba(255, 255, 255, 0.1);
+color: var(--accent-color);
+}
+.hero-image {
+max-width: 650px;
+margin: 60px auto 0;
+border-radius: 20px;
+overflow: hidden;
+box-shadow: var(--shadow-hover);
+animation: float 6s ease-in-out infinite;
+border: 10px solid rgba(100, 255, 218, 0.2);
+}
+.hero-image img {
+width: 100%;
+display: block;
+}
+/* Features Section */
+.features {
+padding: 100px 0;
+background-color: var(--secondary-color);
+}
+.section-title {
+text-align: center;
+margin-bottom: 70px;
+}
+.section-title h2 {
+font-size: 42px;
+color: #e6f1ff;
+margin-bottom: 15px;
+position: relative;
+display: inline-block;
+}
+.section-title h2::after {
+content: '';
+position: absolute;
+bottom: -10px;
+left: 50%;
+transform: translateX(-50%);
+width: 70px;
+height: 4px;
+background-color: var(--accent-color);
+border-radius: 2px;
+}
+.section-title p {
+color: var(--gray-color);
+font-size: 18px;
+margin-top: 25px;
+max-width: 650px;
+margin-left: auto;
+margin-right: auto;
+}
+.features-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 30px;
+margin-top: 30px;
+}
+.feature-card {
+background: var(--primary-color);
+border-radius: var(--border-radius);
+padding: 35px 30px;
+text-align: center;
+box-shadow: var(--shadow);
+transition: var(--transition);
+border: 1px solid rgba(100, 255, 218, 0.1);
+}
+.feature-card:hover {
+transform: translateY(-10px);
+box-shadow: var(--shadow-hover);
+border-color: rgba(100, 255, 218, 0.3);
+}
+.feature-icon {
+width: 80px;
+height: 80px;
+background: rgba(100, 255, 218, 0.1);
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+margin: 0 auto 25px;
+color: var(--accent-color);
+font-size: 32px;
+}
+.feature-card h3 {
+font-size: 24px;
+margin-bottom: 15px;
+color: #e6f1ff;
+}
+.feature-card p {
+color: var(--gray-color);
+}
+/* Products Section */
+.products {
+padding: 100px 0;
+background-color: var(--dark-color);
+}
+.products-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 35px;
+margin-top: 50px;
+}
+.product-card {
+background: var(--primary-color);
+border-radius: var(--border-radius);
+overflow: hidden;
+box-shadow: var(--shadow);
+transition: var(--transition);
+border: 1px solid rgba(100, 255, 218, 0.1);
+}
+.product-card:hover {
+transform: translateY(-10px);
+box-shadow: var(--shadow-hover);
+border-color: rgba(100, 255, 218, 0.3);
+}
+.product-image {
+height: 250px;
+overflow: hidden;
+position: relative;
+}
+.product-image img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+transition: var(--transition);
+}
+.product-card:hover .product-image img {
+transform: scale(1.1);
+}
+.product-badge {
+position: absolute;
+top: 15px;
+right: 15px;
+background: linear-gradient(135deg, #64ffda 0%, #0a192f 100%);
+color: var(--dark-color);
+padding: 5px 12px;
+border-radius: 20px;
+font-weight: 600;
+font-size: 14px;
+}
+.product-info {
+padding: 25px;
+}
+.product-category {
+color: var(--accent-color);
+font-weight: 500;
+font-size: 14px;
+text-transform: uppercase;
+letter-spacing: 1px;
+margin-bottom: 10px;
+}
+.product-title {
+font-size: 22px;
+margin-bottom: 10px;
+color: #e6f1ff;
+}
+.product-price {
+font-size: 24px;
+font-weight: 700;
+color: var(--accent-color);
+margin: 10px 0;
+}
+.product-rating {
+color: #f59e0b;
+margin: 8px 0;
+}
+.add-to-cart {
+background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+color: var(--accent-color);
+border: 2px solid var(--accent-color);
+width: 100%;
+padding: 14px;
+border-radius: 50px;
+font-weight: 600;
+font-size: 16px;
+margin-top: 15px;
+cursor: pointer;
+transition: var(--transition);
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.add-to-cart i {
+margin-right: 8px;
+}
+.add-to-cart:hover {
+background: rgba(100, 255, 218, 0.1);
+transform: translateY(-3px);
+box-shadow: 0 6px 20px rgba(100, 255, 218, 0.3);
+}
+/* Testimonials Section */
+.testimonials {
+padding: 100px 0;
+background-color: var(--primary-color);
+position: relative;
+overflow: hidden;
+}
+.testimonials::before {
+content: '"';
+position: absolute;
+top: -40px;
+left: 50%;
+transform: translateX(-50%);
+font-size: 300px;
+color: rgba(100, 255, 218, 0.05);
+font-family: Georgia, serif;
+line-height: 1;
+}
+.testimonials-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 30px;
+margin-top: 50px;
+}
+.testimonial-card {
+background: var(--secondary-color);
+border-radius: var(--border-radius);
+padding: 35px;
+box-shadow: var(--shadow);
+position: relative;
+margin-top: 30px;
+border: 1px solid rgba(100, 255, 218, 0.1);
+}
+.testimonial-card::before {
+content: '';
+position: absolute;
+top: -15px;
+left: 20px;
+width: 0;
+height: 0;
+border-left: 15px solid transparent;
+border-right: 15px solid transparent;
+border-bottom: 20px solid var(--secondary-color);
+}
+.testimonial-text {
+font-style: italic;
+margin-bottom: 25px;
+position: relative;
+z-index: 1;
+color: #a8b2d1;
+}
+.testimonial-author {
+display: flex;
+align-items: center;
+}
+.author-image {
+width: 60px;
+height: 60px;
+border-radius: 50%;
+overflow: hidden;
+margin-right: 15px;
+}
+.author-image img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+.author-info h4 {
+font-size: 20px;
+margin-bottom: 5px;
+color: #e6f1ff;
+}
+.author-info p {
+color: var(--gray-color);
+font-size: 14px;
+}
+.rating {
+color: #f59e0b;
+margin-top: 5px;
+}
+/* Order Form Section */
+.order-section {
+padding: 100px 0;
+background: linear-gradient(135deg, var(--dark-color) 0%, var(--primary-color) 100%);
+color: white;
+position: relative;
+}
+.order-section::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0,0 L100,0 L100,100 Z" fill="rgba(100,255,218,0.05)"/></svg>');
+background-size: cover;
+opacity: 0.3;
+}
+.order-container {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 50px;
+position: relative;
+z-index: 1;
+}
+.order-info h2 {
+font-size: 42px;
+margin-bottom: 25px;
+color: #e6f1ff;
+}
+.order-info p {
+margin-bottom: 25px;
+font-size: 18px;
+opacity: 0.9;
+color: #a8b2d1;
+}
+.order-benefits {
+margin-top: 30px;
+}
+.benefit-item {
+display: flex;
+margin-bottom: 15px;
+}
+.benefit-icon {
+min-width: 30px;
+margin-right: 15px;
+font-size: 20px;
+color: var(--accent-color);
+}
+.order-form {
+background: var(--primary-color);
+border-radius: var(--border-radius);
+padding: 40px;
+box-shadow: var(--shadow-hover);
+color: #e6f1ff;
+border: 1px solid rgba(100, 255, 218, 0.1);
+}
+.form-group {
+margin-bottom: 25px;
+}
+.form-group label {
+display: block;
+margin-bottom: 8px;
+font-weight: 500;
+color: #e6f1ff;
+}
+.form-control {
+width: 100%;
+padding: 15px;
+border: 1px solid var(--light-gray);
+border-radius: 10px;
+font-family: 'Poppins', sans-serif;
+font-size: 16px;
+transition: var(--transition);
+background-color: var(--secondary-color);
+color: #e6f1ff;
+}
+.form-control:focus {
+border-color: var(--accent-color);
+outline: none;
+box-shadow: 0 0 0 3px rgba(100, 255, 218, 0.2);
+}
+textarea.form-control {
+min-height: 120px;
+resize: vertical;
+}
+.submit-btn {
+background: linear-gradient(135deg, var(--dark-color) 0%, var(--primary-color) 100%);
+color: var(--accent-color);
+border: 2px solid var(--accent-color);
+width: 100%;
+padding: 16px;
+border-radius: 50px;
+font-weight: 600;
+font-size: 18px;
+cursor: pointer;
+transition: var(--transition);
+margin-top: 10px;
+box-shadow: 0 4px 15px rgba(100, 255, 218, 0.3);
+}
+.submit-btn:hover {
+transform: translateY(-2px);
+box-shadow: 0 6px 20px rgba(100, 255, 218, 0.5);
+background: rgba(100, 255, 218, 0.1);
+}
+.submit-btn i {
+margin-left: 8px;
+}
+/* FAQ Section */
+.faq-section {
+padding: 100px 0;
+background-color: var(--secondary-color);
+}
+.faq-container {
+max-width: 800px;
+margin: 50px auto 0;
+}
+.faq-item {
+background: var(--primary-color);
+border-radius: 10px;
+margin-bottom: 15px;
+box-shadow: var(--shadow);
+overflow: hidden;
+border: 1px solid rgba(100, 255, 218, 0.1);
+}
+.faq-question {
+padding: 20px 25px;
+font-weight: 600;
+font-size: 18px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+cursor: pointer;
+transition: var(--transition);
+color: #e6f1ff;
+}
+.faq-question:hover {
+background-color: rgba(100, 255, 218, 0.05);
+}
+.faq-question.active {
+background-color: rgba(100, 255, 218, 0.1);
+color: var(--accent-color);
+}
+.faq-question i {
+transition: var(--transition);
+font-size: 18px;
+}
+.faq-question.active i {
+transform: rotate(180deg);
+color: var(--accent-color);
+}
+.faq-answer {
+padding: 0 25px;
+max-height: 0;
+overflow: hidden;
+transition: max-height 0.3s ease, padding 0.3s ease;
+color: var(--gray-color);
+background-color: rgba(17, 34, 64, 0.5);
+}
+.faq-answer.show {
+padding: 15px 25px 25px;
+max-height: 500px;
+}
+/* Footer */
+footer {
+background: linear-gradient(135deg, var(--dark-color) 0%, #07111f 100%);
+color: #e6f1ff;
+padding: 80px 0 30px;
+}
+.footer-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 40px;
+margin-bottom: 50px;
+}
+.footer-col h3 {
+font-size: 24px;
+margin-bottom: 30px;
+position: relative;
+padding-bottom: 15px;
+color: #e6f1ff;
+}
+.footer-col h3::after {
+content: '';
+position: absolute;
+bottom: 0;
+left: 0;
+width: 40px;
+height: 3px;
+background-color: var(--accent-color);
+}
+.footer-col p {
+color: var(--gray-color);
+margin-bottom: 20px;
+}
+.footer-links {
+list-style: none;
+}
+.footer-links li {
+margin-bottom: 15px;
+}
+.footer-links a {
+color: var(--gray-color);
+text-decoration: none;
+transition: var(--transition);
+display: block;
+padding: 5px 0;
+}
+.footer-links a:hover {
+color: var(--accent-color);
+transform: translateX(5px);
+}
+.footer-links i {
+margin-right: 10px;
+width: 20px;
+}
+.social-links {
+display: flex;
+margin-top: 20px;
+}
+.social-links a {
+display: flex;
+align-items: center;
+justify-content: center;
+width: 40px;
+height: 40px;
+border-radius: 50%;
+background-color: rgba(100, 255, 218, 0.1);
+color: var(--accent-color);
+margin-right: 10px;
+transition: var(--transition);
+}
+.social-links a:hover {
+background-color: rgba(100, 255, 218, 0.2);
+transform: translateY(-3px);
+}
+.copyright {
+text-align: center;
+padding-top: 30px;
+border-top: 1px solid rgba(100, 255, 218, 0.1);
+color: var(--gray-color);
+font-size: 15px;
+}
+/* Animations */
+@keyframes fadeInDown {
+from {
+opacity: 0;
+transform: translateY(-30px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+@keyframes fadeInUp {
+from {
+opacity: 0;
+transform: translateY(30px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+@keyframes float {
+0% {
+transform: translateY(0px);
+}
+50% {
+transform: translateY(-15px);
+}
+100% {
+transform: translateY(0px);
+}
+}
+/* Responsive Design */
+@media (max-width: 992px) {
+.hero h1 {
+font-size: 48px;
+}
+.hero p {
+font-size: 20px;
+}
+}
+@media (max-width: 768px) {
+.mobile-menu-btn {
+display: block;
+}
+nav ul {
+position: fixed;
+top: 80px;
+right: -100%;
+flex-direction: column;
+background: var(--primary-color);
+width: 80%;
+height: calc(100vh - 80px);
+padding: 30px;
+box-shadow: -5px 0 15px rgba(0, 0, 0, 0.3);
+transition: var(--transition);
+z-index: 999;
+}
+nav ul.active {
+right: 0;
+}
+nav ul li {
+margin: 15px 0;
+}
+.hero h1 {
+font-size: 40px;
+}
+.hero p {
+font-size: 18px;
+}
+.hero-buttons {
+flex-direction: column;
+align-items: center;
+}
+.hero-buttons .btn {
+width: 100%;
+max-width: 300px;
+}
+.section-title h2 {
+font-size: 36px;
+}
+.order-container {
+grid-template-columns: 1fr;
+}
+.order-info h2 {
+font-size: 36px;
+}
+}
+@media (max-width: 480px) {
+.hero h1 {
+font-size: 36px;
+}
+.section-title h2 {
+font-size: 32px;
+}
+.product-price {
+font-size: 22px;
+}
+.btn {
+padding: 14px 30px;
+font-size: 16px;
+}
+.whatsapp-btn {
+padding: 10px 15px;
+font-size: 14px;
+}
+.whatsapp-btn i {
+margin-right: 5px;
+font-size: 18px;
+}
+.logo {
+font-size: 24px;
+}
+.logo i {
+font-size: 26px;
+}
+}
+</style>
+</head>
+<body>
+<!-- Header Section -->
+<header>
+<div class="container header-container">
+<a href="#" class="logo">
+<i class="fas fa-shoe-prints"></i>
+ST<span>Style</span>
+</a>
+<button class="mobile-menu-btn">
+<i class="fas fa-bars"></i>
+</button>
+<nav>
+<ul>
+<li><a href="#home" class="active">Beranda</a></li>
+<li><a href="#products">Produk</a></li>
+<li><a href="#testimonials">Testimoni</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#order">Pesan Sekarang</a></li>
+</ul>
+</nav>
+<div class="header-icons">
+<a href="#"><i class="fas fa-search"></i></a>
+<a href="#"><i class="fas fa-shopping-bag"></i></a>
+<a href="https://wa.me/6281234567890?text=Halo%20STStyle,%20saya%20tertarik%20dengan%20produk%20Anda" class="whatsapp-btn">
+<i class="fab fa-whatsapp"></i> WhatsApp
+</a>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="hero" id="home">
+<div class="container">
+<div class="hero-content">
+<h1>Sepatu Premium untuk Setiap Langkah Gaya Hidup Anda</h1>
+<p>Kami menghadirkan koleksi sepatu eksklusif dengan desain modern, kualitas premium, dan kenyamanan maksimal untuk menemani setiap aktivitas Anda.</p>
+<div class="hero-buttons">
+<a href="#order" class="btn">Pesan Sekarang</a>
+<a href="#products" class="btn btn-secondary">Lihat Koleksi</a>
+</div>
+</div>
+<div class="hero-image">
+<img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d32?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80" alt="Sepatu Premium STStyle">
+</div>
+</div>
+</section>
+<!-- Features Section -->
+<section class="features">
+<div class="container">
+<div class="section-title">
+<h2>Mengapa Memilih Kami?</h2>
+<p>Kami berkomitmen untuk memberikan pengalaman berbelanja sepatu terbaik dengan kualitas yang tak tertandingi dan layanan pelanggan yang prima.</p>
+</div>
+<div class="features-grid">
+<div class="feature-card">
+<div class="feature-icon">
+<i class="fas fa-shipping-fast"></i>
+</div>
+<h3>Pengiriman Cepat</h3>
+<p>Pesanan diproses dalam 24 jam dan dikirim ke seluruh Indonesia dengan ekspedisi terpercaya.</p>
+</div>
+<div class="feature-card">
+<div class="feature-icon">
+<i class="fas fa-medal"></i>
+</div>
+<h3>Kualitas Premium</h3>
+<p>Setiap produk melalui quality control ketat untuk memastikan kenyamanan dan daya tahan maksimal.</p>
+</div>
+<div class="feature-card">
+<div class="feature-icon">
+<i class="fas fa-headset"></i>
+</div>
+<h3>Layanan 24/7</h3>
+<p>Tim customer service kami siap membantu Anda kapan saja melalui WhatsApp, telepon, atau email.</p>
+</div>
+<div class="feature-card">
+<div class="feature-icon">
+<i class="fas fa-undo"></i>
+</div>
+<h3>Garansi 30 Hari</h3>
+<p>Nikmati garansi pengembalian uang 30 hari jika produk tidak sesuai dengan deskripsi atau cacat produksi.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Products Section -->
+<section class="products" id="products">
+<div class="container">
+<div class="section-title">
+<h2>Koleksi Terbaru Kami</h2>
+<p>Temukan sepatu impian Anda dari koleksi terbaru kami yang dirancang khusus untuk memberikan kenyamanan dan gaya yang tak tertandingi.</p>
+</div>
+<div class="products-grid">
+<div class="product-card">
+<div class="product-image">
+<img src="sepatu5.jpg" alt="Sepatu Running Pro">
+<div class="product-badge">Terlaris</div>
+</div>
+<div class="product-info">
+<div class="product-category"></div>
+<h3 class="product-title">Elegance Red Stiletto Heels</h3>
+<p>Sepasang high heels berwarna merah marun yang mengkilap ini dirancang untuk wanita yang ingin tampil memukau tanpa mengorbankan kualitas.</p>
+<div class="product-price">Rp 5.545.000</div>
+<div class="product-rating">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star-half-alt"></i>
+</div>
+<button class="add-to-cart">
+<i class="fas fa-shopping-cart"></i> Tambah ke Keranjang
+</button>
+</div>
+</div>
+<div class="product-card">
+<div class="product-image">
+<img src="sepatu4.jpg" alt="Sepatu Casual Urban">
+</div>
+<div class="product-info">
+<div class="product-category"></div>
+<h3 class="product-title">Elegance Slingback Heels</h3>
+<p>Sepasang high heels berwarna mahogany yang serbaguna ini dirancang untuk wanita modern yang menghargai kenyamanan tanpa mengorbankan gaya.</p>
+<div class="product-price">Rp 1.000.000</div>
+<div class="product-rating">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="far fa-star"></i>
+</div>
+<button class="add-to-cart">
+<i class="fas fa-shopping-cart"></i> Tambah ke Keranjang
+</button>
+</div>
+</div>
+<div class="product-card">
+<div class="product-image">
+<img src="sepatu hils3.jpg" alt="Sepatu Sneakers Classic">
+<div class="product-badge">Diskon</div>
+</div>
+<div class="product-info">
+<div class="product-category"></div>
+<h3 class="product-title">Prada Slingback Heels</h3>
+<p>Sepasang high heels berwarna nude yang serbaguna ini dirancang untuk wanita modern yang menghargai kenyamanan tanpa mengorbankan gaya.</p>
+<div class="product-price">Rp 649.000</div>
+<div class="product-rating">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+</div>
+<button class="add-to-cart">
+<i class="fas fa-shopping-cart"></i> Tambah ke Keranjang
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="testimonials" id="testimonials">
+<div class="container">
+<div class="section-title">
+<h2>Apa Kata Pelanggan Kami</h2>
+<p>Kami selalu berusaha memberikan yang terbaik untuk setiap pelanggan. Berikut adalah beberapa testimoni dari pelanggan setia STStyle.</p>
+</div>
+<div class="testimonials-grid">
+<div class="testimonial-card">
+<p class="testimonial-text">"Sepatu yang saya pesan benar-benar nyaman dipakai untuk aktivitas sehari-hari. Kualitasnya premium dan pengirimannya sangat cepat. Terima kasih STStyle!"</p>
+<div class="testimonial-author">
+<div class="author-image">
+<img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Siti Rahayu">
+</div>
+<div class="author-info">
+<h4>Siti Rahayu</h4>
+<p>Jakarta Selatan</p>
+<div class="rating">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+</div>
+</div>
+</div>
+</div>
+<div class="testimonial-card">
+<p class="testimonial-text">"Ini adalah toko online sepatu terbaik yang pernah saya temui. Customer servicenya sangat responsif dan membantu saya memilih ukuran yang tepat. Sepatunya juga sesuai dengan gambar."</p>
+<div class="testimonial-author">
+<div class="author-image">
+<img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Budi Santoso">
+</div>
+<div class="author-info">
+<h4>Budi Santoso</h4>
+<p>Surabaya</p>
+<div class="rating">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star-half-alt"></i>
+</div>
+</div>
+</div>
+</div>
+<div class="testimonial-card">
+<p class="testimonial-text">"Saya sangat puas dengan kualitas sepatu dari STStyle. Meskipun harganya terjangkau, tapi kualitasnya tidak kalah dengan brand internasional. Pasti akan belanja lagi!"</p>
+<div class="testimonial-author">
+<div class="author-image">
+<img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Dewi Lestari">
+</div>
+<div class="author-info">
+<h4>Dewi Lestari</h4>
+<p>Bandung</p>
+<div class="rating">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Order Form Section -->
+<section class="order-section" id="order">
+<div class="container">
+<div class="order-container">
+<div class="order-info">
+<h2>Pesan Sekarang & Dapatkan Diskon 15%</h2>
+<p>Isi formulir di bawah ini untuk memesan sepatu premium kami. Dapatkan diskon 15% untuk pembelian pertama Anda dengan menggunakan kode: <strong>WELCOME15</strong></p>
+<p>Tim kami akan segera menghubungi Anda melalui WhatsApp untuk konfirmasi pesanan dan pembayaran.</p>
+<div class="order-benefits">
+<div class="benefit-item">
+<div class="benefit-icon">
+<i class="fas fa-check-circle"></i>
+</div>
+<div>Gratis ongkos kirim untuk pembelian di atas Rp 500.000</div>
+</div>
+<div class="benefit-item">
+<div class="benefit-icon">
+<i class="fas fa-check-circle"></i>
+</div>
+<div>Garansi keaslian produk 100%</div>
+</div>
+<div class="benefit-item">
+<div class="benefit-icon">
+<i class="fas fa-check-circle"></i>
+</div>
+<div>Pengiriman cepat dalam 1-3 hari kerja</div>
+</div>
+</div>
+</div>
+<div class="order-form">
+<form id="shoe-order-form">
+<div class="form-group">
+<label for="name">Nama Lengkap</label>
+<input type="text" id="name" class="form-control" placeholder="Masukkan nama lengkap Anda" required>
+</div>
+<div class="form-group">
+<label for="phone">Nomor WhatsApp</label>
+<input type="tel" id="phone" class="form-control" placeholder="Contoh: 081234567890" required>
+</div>
+<div class="form-group">
+<label for="product">Pilih Produk</label>
+<select id="product" class="form-control" required>
+<option value="">-- Pilih Produk --</option>
+<option value="Running Pro X1">Running Pro X1 - Rp 899.000</option>
+<option value="Urban Walker">Urban Walker - Rp 749.000</option>
+<option value="Classic Retro">Classic Retro - Rp 649.000</option>
+<option value="Business Formal">Business Formal - Rp 999.000</option>
+<option value="Hiking Adventure">Hiking Adventure - Rp 1.199.000</option>
+</select>
+</div>
+<div class="form-group">
+<label for="size">Ukuran Sepatu</label>
+<select id="size" class="form-control" required>
+<option value="">-- Pilih Ukuran --</option>
+<option value="38">38</option>
+<option value="39">39</option>
+<option value="40">40</option>
+<option value="41">41</option>
+<option value="42">42</option>
+<option value="43">43</option>
+<option value="44">44</option>
+</select>
+</div>
+<div class="form-group">
+<label for="quantity">Jumlah</label>
+<input type="number" id="quantity" class="form-control" min="1" value="1" required>
+</div>
+<div class="form-group">
+<label for="message">Catatan Tambahan (Opsional)</label>
+<textarea id="message" class="form-control" placeholder="Misal: Warna favorit, alamat pengiriman detail, dll"></textarea>
+</div>
+<button type="submit" class="submit-btn">
+Kirim Pesanan via WhatsApp <i class="fab fa-whatsapp"></i>
+</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="faq-section" id="faq">
+<div class="container">
+<div class="section-title">
+<h2>Pertanyaan yang Sering Diajukan</h2>
+<p>Temukan jawaban untuk pertanyaan umum seputar produk, pemesanan, dan pengiriman kami.</p>
+</div>
+<div class="faq-container">
+<div class="faq-item">
+<div class="faq-question">
+Apa saja metode pembayaran yang tersedia?
+<i class="fas fa-chevron-down"></i>
+</div>
+<div class="faq-answer">
+<p>Kami menyediakan berbagai metode pembayaran yang mudah dan aman, termasuk transfer bank (BCA, Mandiri, BNI), e-wallet (GoPay, OVO, DANA), dan pembayaran melalui minimarket (Alfamart, Indomaret).</p>
+</div>
+</div>
+<div class="faq-item">
+<div class="faq-question">
+Berapa lama waktu pengiriman?
+<i class="fas fa-chevron-down"></i>
+</div>
+<div class="faq-answer">
+<p>Waktu pengiriman tergantung pada lokasi Anda. Untuk Jabodetabek: 1-2 hari kerja. Untuk Pulau Jawa: 2-3 hari kerja. Untuk luar Jawa: 3-5 hari kerja. Kami menggunakan ekspedisi terpercaya seperti JNE, J&T, dan SiCepat.</p>
+</div>
+</div>
+<div class="faq-item">
+<div class="faq-question">
+Bagaimana jika ukuran sepatu tidak pas?
+<i class="fas fa-chevron-down"></i>
+</div>
+<div class="faq-answer">
+<p>Kami menyediakan layanan penukaran ukuran gratis dalam waktu 7 hari setelah barang diterima. Syaratnya: produk masih dalam kondisi baru, label masih menempel, dan disertai dengan kemasan original.</p>
+</div>
+</div>
+<div class="faq-item">
+<div class="faq-question">
+Apakah ada garansi produk?
+<i class="fas fa-chevron-down"></i>
+</div>
+<div class="faq-answer">
+<p>Ya, semua produk kami bergaransi 30 hari untuk kerusakan pabrik atau cacat produksi. Garansi tidak berlaku untuk kerusakan akibat pemakaian tidak wajar atau kecelakaan.</p>
+</div>
+</div>
+<div class="faq-item">
+<div class="faq-question">
+Bagaimana cara merawat sepatu agar tahan lama?
+<i class="fas fa-chevron-down"></i>
+</div>
+<div class="faq-answer">
+<p>Untuk merawat sepatu Anda: 1) Bersihkan secara rutin dengan sikat lembut, 2) Hindari terkena air hujan secara langsung, 3) Simpan di tempat kering dan tidak lembab, 4) Gunakan shoe tree untuk menjaga bentuk sepatu, 5) Untuk sepatu kulit, gunakan conditioner khusus kulit secara berkala.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div class="footer-col">
+<h3>STStyle</h3>
+<p>Toko online sepatu premium dengan kualitas terbaik, desain modern, dan harga terjangkau untuk menemani setiap langkah Anda.</p>
+<div class="social-links">
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fab fa-twitter"></i></a>
+<a href="#"><i class="fab fa-tiktok"></i></a>
+</div>
+</div>
+<div class="footer-col">
+<h3>Layanan Pelanggan</h3>
+<ul class="footer-links">
+<li><a href="#"><i class="fas fa-chevron-right"></i> Hubungi Kami</a></li>
+<li><a href="#"><i class="fas fa-chevron-right"></i> Panduan Ukuran</a></li>
+<li><a href="#"><i class="fas fa-chevron-right"></i> Kebijakan Pengembalian</a></li>
+<li><a href="#"><i class="fas fa-chevron-right"></i> Syarat & Ketentuan</a></li>
+<li><a href="#"><i class="fas fa-chevron-right"></i> Kebijakan Privasi</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h3>Kategori Produk</h3>
+<ul class="footer-links">
+<li><a href="#"><i class="fas fa-chevron-right"></i> Sepatu Running</a></li>
+<li><a href="#"><i class="fas fa-chevron-right"></i> Sepatu Casual</a></li>
+<li><a href="#"><i class="fas fa-chevron-right"></i> Sepatu Formal</a></li>
+<li><a href="#"><i class="fas fa-chevron-right"></i> Sepatu Sneakers</a></li>
+<li><a href="#"><i class="fas fa-chevron-right"></i> Sepatu Outdoor</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h3>Hubungi Kami</h3>
+<ul class="footer-links">
+<li><a href="#"><i class="fas fa-map-marker-alt"></i> Jl. Gaya Mode No. 123, Nganjuk Jawa Timur</a></li>
+<li><a href="tel:+62215551234"><i class="fas fa-phone"></i> (021) 555 1234</a></li>
+<li><a href="mailto:info@ststyle.com"><i class="fas fa-envelope"></i> info@ststyle.com</a></li>
+<li><a href="https://wa.me/6281234567890"><i class="fab fa-whatsapp"></i> WhatsApp: 0812-3456-7890</a></li>
+</ul>
+</div>
+</div>
+<div class="copyright">
+<p>&copy; 2026 STStyle. All Rights Reserved. | Toko Online Sepatu Premium Indonesia</p>
+</div>
+</div>
+</footer>
+<script>
+// Mobile Menu Toggle
+const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+const navMenu = document.querySelector('nav ul');
+mobileMenuBtn.addEventListener('click', () => {
+navMenu.classList.toggle('active');
+mobileMenuBtn.innerHTML = navMenu.classList.contains('active')
+? '<i class="fas fa-times"></i>'
+: '<i class="fas fa-bars"></i>';
+});
+// Close mobile menu when clicking a link
+document.querySelectorAll('nav ul li a').forEach(link => {
+link.addEventListener('click', () => {
+navMenu.classList.remove('active');
+mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+});
+});
+// FAQ Accordion
+const faqQuestions = document.querySelectorAll('.faq-question');
+faqQuestions.forEach(question => {
+question.addEventListener('click', () => {
+const answer = question.nextElementSibling;
+const isActive = question.classList.contains('active');
+// Close all other answers
+document.querySelectorAll('.faq-answer').forEach(ans => {
+ans.classList.remove('show');
+});
+document.querySelectorAll('.faq-question').forEach(q => {
+q.classList.remove('active');
+});
+// Toggle current answer
+if (!isActive) {
+answer.classList.add('show');
+question.classList.add('active');
+}
+});
+});
+// Form Submission Handler
+const orderForm = document.getElementById('shoe-order-form');
+orderForm.addEventListener('submit', function(e) {
+e.preventDefault();
+// Get form values
+const name = document.getElementById('name').value;
+const phone = document.getElementById('phone').value.replace(/\D/g, ''); // Remove non-digit characters
+const product = document.getElementById('product').value;
+const size = document.getElementById('size').value;
+const quantity = document.getElementById('quantity').value;
+const message = document.getElementById('message').value;
+// Validate WhatsApp number (Indonesian format)
+if (phone.length < 10 || phone.length > 13) {
+alert('Nomor WhatsApp tidak valid. Harap masukkan nomor yang benar.');
+return;
+}
+// Format WhatsApp message
+let whatsappMessage = `Halo STStyle, saya ingin memesan sepatu dengan detail berikut:
+`;
+whatsappMessage += `Nama: ${name}
+`;
+whatsappMessage += `Produk: ${product}
+`;
+whatsappMessage += `Ukuran: ${size}
+`;
+whatsappMessage += `Jumlah: ${quantity} pcs
+`;
+if (message) {
+whatsappMessage += `Catatan: ${message}
+`;
+}
+whatsappMessage += `
+Mohon konfirmasi ketersediaan stok dan total pembayaran. Terima kasih.`;
+// Encode message for URL
+const encodedMessage = encodeURIComponent(whatsappMessage);
+// WhatsApp API URL (Indonesian number format)
+const whatsappURL = `https://wa.me/6281234567890?text=${encodedMessage}`;
+// Open WhatsApp in new tab
+window.open(whatsappURL, '_blank');
+// Reset form
+orderForm.reset();
+// Show success message
+alert('Terima kasih! Formulir pesanan Anda telah dikirim. Kami akan segera menghubungi Anda melalui WhatsApp.');
+});
+// Add to cart button functionality
+const addToCartButtons = document.querySelectorAll('.add-to-cart');
+addToCartButtons.forEach(button => {
+button.addEventListener('click', function() {
+const productCard = this.closest('.product-card');
+const productName = productCard.querySelector('.product-title').textContent;
+const productPrice = productCard.querySelector('.product-price').textContent;
+alert(`"${productName}" berhasil ditambahkan ke keranjang!
+Harga: ${productPrice}
+Silakan lanjutkan ke halaman pesanan untuk checkout.`);
+});
+});
+// Smooth scrolling for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+anchor.addEventListener('click', function(e) {
+e.preventDefault();
+const targetId = this.getAttribute('href');
+if(targetId === '#') return;
+const targetElement = document.querySelector(targetId);
+if(targetElement) {
+window.scrollTo({
+top: targetElement.offsetTop - 80,
+behavior: 'smooth'
+});
+}
+});
+});
+// Animation on scroll for hero section elements
+document.addEventListener('DOMContentLoaded', function() {
+const heroParagraph = document.querySelector('.hero p');
+const heroButtons = document.querySelector('.hero-buttons');
+// Trigger animations after page load
+setTimeout(() => {
+heroParagraph.style.opacity = '1';
+heroParagraph.style.transform = 'translateY(0)';
+}, 300);
+setTimeout(() => {
+heroButtons.style.opacity = '1';
+heroButtons.style.transform = 'translateY(0)';
+}, 500);
+});
+</script>
+</body>
+</html>
